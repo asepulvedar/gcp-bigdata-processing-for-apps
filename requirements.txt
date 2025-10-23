@@ -1,0 +1,6 @@
+Flask<=3.1.2
+google-cloud-bigquery<=3.38.0
+flask-wtf<=1.2.2
+wtforms<=3.2.1
+google-auth<=2.41.1
+ipykernel<=7.0.1

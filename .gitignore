@@ -1,0 +1,57 @@
+# Python
+###################
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# PyInstaller
+*.spec
+
+
+# Cloud Credentials & Sensitive Files
+#####################################
+# Google Cloud Platform service account key files
+*.json
+
+# Other sensitive files
+secrets/
+credentials/
+*.pem
+
+
+# IDE & Editor Files
+####################
+.idea/
+.vscode/
+.DS_Store
+*.swp
